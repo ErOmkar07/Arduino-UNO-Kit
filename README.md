@@ -1,74 +1,49 @@
 # Arduino UNO Kit
 
-## 📌 Description
-This repository contains all the required resources, documentation, and examples for understanding and working with the Arduino UNO development board.
+This repository contains useful hardware and development resources for the Arduino UNO board.
 
-It is organized based on the lecture:
-**"Fundamentals of Arduino UNO (Hardware & Software)"**
+## Included Files
 
----
+- Datasheet PDF
+- Full Pinout PDF
+- Schematics PDF
+- CAD Files
 
-## 📂 Repository Structure
+## Purpose
 
-### 🔧 Hardware
-- Arduino UNO board details
-- Pin configuration (Digital, Analog, Power)
-- Circuit diagrams
-- Component connections
+This repository is created for students, electronics learners, embedded systems developers, and hardware designers.
 
-### 💻 Software
-- Arduino IDE installation guide
-- Drivers setup
-- Board configuration steps
+It helps in:
+- Understanding Arduino UNO hardware
+- PCB design and circuit development
+- Embedded systems learning
+- Electronics project development
 
-### 🧪 Code Examples
-- LED Blink Program
-- Button Input
-- Serial Communication
+## Features of Arduino UNO
+
+- ATmega328P microcontroller
+- Digital and Analog I/O pins
+- Easy programming with Arduino IDE
+- USB communication support
+- Suitable for beginners and advanced projects
+
+## Applications
+
+- Robotics
+- IoT Projects
 - Sensor Interfacing
+- Automation Systems
+- Embedded Projects
 
-### 📄 Datasheets
-- ATmega328P Datasheet
-- Arduino UNO schematic
-- Sensor datasheets (if used)
+## Repository Files
 
-### 📘 Documentation
-- Notes based on lecture slides
-- Important concepts
-- Working principles
+| File Name | Description |
+|-----------|-------------|
+| AKX00037-datasheet.pdf | Technical datasheet |
+| AKX00037-schematics.pdf | Circuit schematics |
+| ASX00037-full-pinout.pdf | Full pinout information |
+| AKX00037-cad-files.zip | CAD design resources |
 
----
+## Author
 
-## ⚙️ Requirements
-- Arduino UNO Board
-- USB Cable
-- Arduino IDE
-- Basic electronic components
-
----
-
-## 🚀 Getting Started
-
-1. Install Arduino IDE
-2. Connect Arduino UNO to PC
-3. Select Board: `Arduino UNO`
-4. Select Port (COM)
-5. Upload sample code
-
----
-
-## 🎯 Objectives
-- Understand Arduino hardware
-- Learn programming basics
-- Interface sensors and devices
-- Develop mini projects
-
----
-
-## 👨‍💻 Author
-Omkar Patil
-
----
-
-## 📅 Date
-March 2026
+Created by Omkar Patil.
